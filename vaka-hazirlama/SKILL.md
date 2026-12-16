@@ -19,7 +19,7 @@ Bu skill öğretim vakası içindir. Araştırma yöntemi olarak vaka çalışma
 
 | Durak | Sen getirirsin | Hoca karar verir |
 | --- | --- | --- |
-| 1. Çerçeve (bölüm 1) | Dersi tanıma soruları, rehberden çıkan şartlar, konudan üç vaka fikri | Bölüm, ders, konu, düzey, öğrenme hedefi, çalışma biçimi |
+| 1. Çerçeve (bölüm 1) | Dersi tanıma soruları, rehberden çıkan şartlar, varsa dersin izlencesi, konudan üç vaka fikri | Bölüm, ders, konu, düzey, öğrenme hedefi, çalışma biçimi |
 | 2. İkilem (bölüm 2) | Karar alıcı ve dengeli A/B seçenekleri | İkilem gerçekçi mi, neyi değiştirelim? |
 | 3. Veri ve saha (bölüm 3, 4, 6) | Doğrulanmış veri, eksikler, görüşme soruları | Kendi bilgisi, tanıdığı uygulayıcı, gerçek mi kurgu mu |
 | 4. Vaka metni (bölüm 5) | Metin ve veri eki | Ton, ayrıntı, inandırıcı olmayan yerler |
@@ -126,6 +126,16 @@ Varsayılan tür karar vakasıdır. Ders ve süre başka bir türü gerektiriyor
 - Uzun rehberleri ve ekleri sonuna kadar oku. Etik, izin ve yazım kuralları çoğunlukla son sayfalardadır.
 - Kullanıcının elinde gerçek görüşme, kurum verisi, dosya ya da saha notu varsa vakayı bunların üzerine kur.
 - Yazmadan önce bir ila üç öğrenme hedefini ve vaka türünü hocayla birlikte belirle.
+
+### İstanbul Aydın Üniversitesi İİBF dersleri: hazır izlence
+
+Bu skill'in klasöründe, `dersler/iau-iibf/` altında, İstanbul Aydın Üniversitesi İktisadi ve İdari Bilimler Fakültesi'nin 11 lisans programındaki 391 dersin EBS'deki izlencesi durur: dersin okutulduğu programlar, öğretim dili, amaç, içerik, öğrenme çıktıları, 14 haftanın konuları ve kaynaklar. Bunlar hocaya EBS'de zaten yazılı olanı yeniden sormamak ve vakayı dersin gerçek haftasına ve öğrenme çıktısına bağlamak içindir. Dersi, konuyu ve haftayı yine hoca seçer.
+
+- **Ne zaman bakılır:** Hoca İAÜ İİBF'de ders verdiğini söylediyse ya da söylediği ders kodu dizinde varsa. Hoca yalnızca bölüm adı verdiyse ve bu ad fakültenin programlarından biriyse (Ekonomi ve Finans, İşletme, Muhasebe ve Finans Yönetimi, Siyaset Bilimi ve Uluslararası İlişkiler, Uluslararası Ticaret ve Finansman, Havacılık Yönetimi, Kamu Yönetimi) bir kez sor: "Dersiniz İstanbul Aydın Üniversitesi İİBF'de mi? Öyleyse dersin EBS'deki izlencesi elimde, oradan ilerleyebiliriz." Aynı adlı bölüm her üniversitede vardır, sormadan varsayma. Başka kurumdan ya da başka fakülteden hocaya bu klasörden söz etme, her zamanki gibi sorarak ilerle.
+- **Nasıl bulunur:** Ders kodu belliyse `dersler/iau-iibf/tr/<KOD>.md` dosyasını doğrudan aç. Kod belli değilse `dersler/iau-iibf/INDEKS.md` içinde ders adını ara; dizin uzundur, tamamını okuma. Türkçe harfler aramayı şaşırttığı için dizinde her adın küçük harfli ve Türkçe harfsiz yazımı da vardır (ör. `kamu maliyesi`), aramayı bu yazımla yap. Birden çok ders eşleşirse hangisi olduğunu hocaya sor. Öğretim dili İngilizce olan derste ya da konuşma İngilizce ilerliyorsa `en/<KOD>.md` dosyasını kullan. Bir dildeki form boşsa ötekine bak.
+- **Nasıl kullanılır:** Bulduğunu iki üç satırla göster ve onaylat: "EBS'de bu dersin 6. haftasında şu konu görünüyor. Vakayı bu haftaya mı kuruyoruz?" Hoca haftayı seçmediyse, konusu bir karara en kolay dönüşen iki üç haftayı öner. Öğrenme hedeflerini dersin öğrenme çıktılarından türet, künyede ve öğretim notunda vakanın hangi çıktıya hizmet ettiğini numarasıyla yaz. Kuramsal bağı dersin içeriğinden, ders öncesi okumayı dersin kaynaklarından seç. Öğrenci düzeyi, sınıf mevcudu ve öğrencinin nerede zorlandığı izlencede yazmaz, bunları yine sor.
+- **Neye dikkat edilir:** Dosya bir çekim anının kopyasıdır, tarihi başında yazar. Hoca dersi izlenceden farklı işliyor ya da formu sonradan güncellemiş olabilir; çelişki varsa hocanın dediği geçerlidir. "EBS'de boş" yazan alanı kendin doldurma, hocaya sor. Haftalık konular dersin adıyla uyuşmuyorsa formda hata olabilir, bunu da sor. Dosyanın başında uyarı varsa oradaki yönergeyi izle.
+- Ders dizinde yoksa (yeni açılmış ders, lisansüstü ders) izlence olmadan, her zamanki gibi sorarak ilerle.
 
 ### Düzeye göre ayar
 
