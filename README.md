@@ -72,20 +72,9 @@ Skill önce hangi bölümde, hangi ders için ve dersin hangi konusunda çalış
 
 Mevzuat, istatistik, kılavuz gibi gerçek verilerin doğrulanması için Claude'un web aramasına erişimi olması gerekir. Word çıktısı isterseniz bunu belirtin.
 
-## İstanbul Aydın Üniversitesi İİBF dersleri
-
-Skill, İstanbul Aydın Üniversitesi İktisadi ve İdari Bilimler Fakültesinin 11 lisans programında yer alan 391 dersin izlenceleriyle birlikte gelir. Bu fakültede ders veriyorsanız dersinizin adını ya da kodunu söylemeniz yeterlidir. Skill, dersin amacını, öğrenme çıktılarını ve 14 haftanın konularını bulduğu için bunları size yeniden sormaz. Böylece vakayı hangi haftaya göre hazırlayacağınıza ve hangi öğrenme çıktısıyla ilişkilendireceğinize, bu bilgileri göz önünde bulundurarak birlikte karar verirsiniz.
-
-- Bilgiler, üniversitenin herkese açık Eğitim Bilgi Sistemindeki (ebs.aydin.edu.tr) ders tanıtım formlarından alınmıştır ve her dersin Türkçe ve İngilizce formu ayrı bir dosyada yer alır.
-- İngilizce formların tamamı ile Türkçe formların 153'ü 11 Kasım 2026'da, Türkçe formların kalan 238'i ise 11 Ağustos 2026'da alınmıştır. Her dosyanın başında alındığı tarih belirtilir. Formunuzu daha sonra güncellediyseniz ya da dersi formda belirtilenden farklı işliyorsanız bunu skill'e söyleyin; sizin verdiğiniz bilgi geçerli kabul edilir.
-- Dosyalarda öğretim elemanlarının adları yer almaz; ayrıca program çıktıları tablosu ile ölçme ve iş yükü tabloları da alınmamıştır.
-- EBS'de boş bırakılan alanlar dosyada "EBS'de boş" ifadesiyle gösterilir ve skill bu bilgileri size sorar.
-- Başka bir fakültede ya da üniversitedeyseniz bu bölüm sizi etkilemez; skill, dersinizle ilgili bilgileri size sorarak ilerler.
-
 ## Dosyalar
 
-- [`vaka-hazirlama/SKILL.md`](vaka-hazirlama/SKILL.md): skill'in yönergesi.
-- [`vaka-hazirlama/dersler/iau-iibf/`](vaka-hazirlama/dersler/iau-iibf/): İstanbul Aydın Üniversitesi İİBF ders izlenceleri. [`INDEKS.md`](vaka-hazirlama/dersler/iau-iibf/INDEKS.md) ders dizinidir, `tr/` ve `en/` klasörlerinde her dersin Türkçe ve İngilizce formu durur.
+- [`vaka-hazirlama/SKILL.md`](vaka-hazirlama/SKILL.md): skill'in tamamı tek dosyadır.
 
 ## Lisans
 
